@@ -1,0 +1,1 @@
+![landing](harmony-ui/assets/icon.png)
