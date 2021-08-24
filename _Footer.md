@@ -1,1 +1,0 @@
-![landing](/assets/icon.png)
